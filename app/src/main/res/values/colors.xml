@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#CCCCCC</color>
+    <color name="colorAiBubble">#F0F0F0</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="chat_background">#212121</color>
+
+    <!-- Dark Theme Colors (Restored) -->
+    <color name="colorPrimaryDark">#1C1C1E</color>
+    <color name="colorOnPrimaryDark">#FFFFFF</color>
+    <color name="colorAiBubbleDark">#3A3A3C</color>
+    <color name="colorTextSecondaryDark">#8E8E93</color>
+    <color name="colorWindowBackgroundDark">#212121</color>
+
+    <color name="light_blue">#ADD8E6</color>
+    <color name="black">#000000</color>
+    <color name="user_chat_bubble">#555555</color>
+    <color name="nav_button_background">#E0E0E0</color>
+</resources>
